@@ -1,0 +1,390 @@
+[
+  {
+    "id": "S01",
+    "url": "https://github.com/vmware/pyvmomi/blob/master/README.rst",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/vcenter/inventory-and-access.md"
+    ]
+  },
+  {
+    "id": "S02",
+    "url": "https://github.com/vmware/pyvmomi-community-samples/blob/master/samples/vm_perf_example.py",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/vcenter/inventory-and-access.md"
+    ]
+  },
+  {
+    "id": "S03",
+    "url": "https://developer.broadcom.com/xapis/vsphere-web-services-api/latest/vim.PerformanceManager.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/vcenter/performance-api.md",
+      "traffice_forecast/vcenter/collection-and-retention.md"
+    ]
+  },
+  {
+    "id": "S04",
+    "url": "https://developer.broadcom.com/xapis/vsphere-web-services-api/latest/vim.PerformanceManager.QuerySpec.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/vcenter/performance-api.md"
+    ]
+  },
+  {
+    "id": "S05",
+    "url": "https://developer.broadcom.com/xapis/vsphere-web-services-api/latest/vim.HistoricalInterval.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/vcenter/collection-and-retention.md"
+    ]
+  },
+  {
+    "id": "S06",
+    "url": "https://developer.broadcom.com/xapis/vsphere-web-services-api/latest/vim.PerformanceManager.ProviderSummary.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/vcenter/collection-and-retention.md"
+    ]
+  },
+  {
+    "id": "S07",
+    "url": "https://developer.broadcom.com/xapis/vsphere-web-services-api/latest/vim.PerformanceManager.CounterInfo.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/vcenter/metrics-catalog.md"
+    ]
+  },
+  {
+    "id": "S08",
+    "url": "https://developer.broadcom.com/xapis/vsphere-web-services-api/latest/vim.PerformanceManager.MetricId.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/vcenter/metrics-catalog.md"
+    ]
+  },
+  {
+    "id": "S09",
+    "url": "https://developer.broadcom.com/xapis/vsphere-web-services-api/latest/vim.PerformanceManager.CounterInfo.Unit.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/vcenter/metrics-catalog.md"
+    ]
+  },
+  {
+    "id": "S10",
+    "url": "https://developer.broadcom.com/xapis/vsphere-web-services-api/latest/cpu_counters.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/vcenter/resource-metrics.md"
+    ]
+  },
+  {
+    "id": "S11",
+    "url": "https://developer.broadcom.com/xapis/vsphere-web-services-api/latest/memory_counters.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/vcenter/resource-metrics.md"
+    ]
+  },
+  {
+    "id": "S12",
+    "url": "https://developer.broadcom.com/xapis/vsphere-web-services-api/latest/network_counters.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/vcenter/resource-metrics.md"
+    ]
+  },
+  {
+    "id": "S13",
+    "url": "https://developer.broadcom.com/xapis/vsphere-web-services-api/latest/disk_counters.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/vcenter/resource-metrics.md"
+    ]
+  },
+  {
+    "id": "S14",
+    "url": "https://pandas.pydata.org/docs/user_guide/timeseries.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/data/quality-and-preprocessing.md"
+    ]
+  },
+  {
+    "id": "S15",
+    "url": "https://scikit-learn.org/stable/auto_examples/applications/plot_time_series_lagged_features.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/forecasting/features-and-targets.md"
+    ]
+  },
+  {
+    "id": "S16",
+    "url": "https://pandas.pydata.org/docs/user_guide/window.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/forecasting/features-and-targets.md"
+    ]
+  },
+  {
+    "id": "S17",
+    "url": "https://otexts.com/fpp3/toolbox.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/forecasting/baseline-models.md"
+    ]
+  },
+  {
+    "id": "S18",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/forecasting/backtesting.md"
+    ]
+  },
+  {
+    "id": "S19",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_pinball_loss.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/forecasting/metrics-and-uncertainty.md"
+    ]
+  },
+  {
+    "id": "S20",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_absolute_error.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/forecasting/metrics-and-uncertainty.md"
+    ]
+  },
+  {
+    "id": "S21",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.root_mean_squared_error.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/forecasting/metrics-and-uncertainty.md"
+    ]
+  },
+  {
+    "id": "S22",
+    "url": "https://lightgbm.readthedocs.io/en/stable/Parameters.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/forecasting/metrics-and-uncertainty.md"
+    ]
+  },
+  {
+    "id": "S23",
+    "url": "https://lightgbm.readthedocs.io/en/stable/Parameters-Tuning.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/forecasting/lightgbm-model.md"
+    ]
+  },
+  {
+    "id": "S24",
+    "url": "https://proceedings.neurips.cc/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/forecasting/lightgbm-model.md"
+    ]
+  },
+  {
+    "id": "S25",
+    "url": "https://lightgbm.readthedocs.io/en/stable/Python-API.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/forecasting/lightgbm-model.md"
+    ]
+  },
+  {
+    "id": "S26",
+    "url": "https://lightgbm.readthedocs.io/en/stable/pythonapi/lightgbm.early_stopping.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/forecasting/lightgbm-model.md"
+    ]
+  },
+  {
+    "id": "S27",
+    "url": "https://www.postgresql.org/docs/16/sql-insert.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/data/postgresql-storage.md"
+    ]
+  },
+  {
+    "id": "S28",
+    "url": "https://www.postgresql.org/docs/16/datatype-datetime.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/data/postgresql-storage.md"
+    ]
+  },
+  {
+    "id": "S29",
+    "url": "https://www.postgresql.org/docs/16/ddl-partitioning.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/data/postgresql-performance.md"
+    ]
+  },
+  {
+    "id": "S30",
+    "url": "https://www.postgresql.org/docs/16/indexes-types.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/data/postgresql-performance.md"
+    ]
+  },
+  {
+    "id": "S31",
+    "url": "https://fastapi.tiangolo.com/async/",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/backend/python-and-fastapi.md"
+    ]
+  },
+  {
+    "id": "S32",
+    "url": "https://docs.python.org/3.11/library/asyncio-task.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/backend/python-and-fastapi.md"
+    ]
+  },
+  {
+    "id": "S33",
+    "url": "https://fastapi.tiangolo.com/advanced/events/",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/backend/python-and-fastapi.md"
+    ]
+  },
+  {
+    "id": "S34",
+    "url": "https://fastapi.tiangolo.com/tutorial/background-tasks/",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/backend/python-and-fastapi.md"
+    ]
+  },
+  {
+    "id": "S35",
+    "url": "https://redis.io/docs/latest/commands/set/",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/backend/redis-cache.md"
+    ]
+  },
+  {
+    "id": "S36",
+    "url": "https://redis.io/docs/latest/develop/clients/redis-py/",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/backend/redis-cache.md"
+    ]
+  },
+  {
+    "id": "S37",
+    "url": "https://redis.io/docs/latest/develop/data-types/streams/",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/backend/redis-streams.md"
+    ]
+  },
+  {
+    "id": "S38",
+    "url": "https://grafana.com/docs/grafana/latest/datasources/postgres/query-editor/",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/operations/grafana-dashboards.md"
+    ]
+  },
+  {
+    "id": "S39",
+    "url": "https://grafana.com/docs/grafana/latest/alerting/fundamentals/alert-rule-evaluation/nodata-and-error-states/",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/operations/grafana-alerts.md"
+    ]
+  },
+  {
+    "id": "S40",
+    "url": "https://grafana.com/docs/grafana/latest/alerting/",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/operations/grafana-alerts.md"
+    ]
+  },
+  {
+    "id": "S41",
+    "url": "https://lightgbm.readthedocs.io/en/stable/pythonapi/lightgbm.Booster.html",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "traffice_forecast/forecasting/model-lifecycle.md"
+    ]
+  },
+  {
+    "id": "S42",
+    "url": "https://developers.llamaindex.ai/python/framework/module_guides/loading/ingestion_pipeline/",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "rag/knowledge-pipeline.md"
+    ]
+  },
+  {
+    "id": "S43",
+    "url": "https://github.com/pgvector/pgvector",
+    "verified_at": "2026-11-27",
+    "kind": "primary_documentation",
+    "used_by": [
+      "rag/knowledge-pipeline.md"
+    ]
+  }
+]

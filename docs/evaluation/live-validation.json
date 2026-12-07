@@ -1,0 +1,1089 @@
+{
+  "retrieval": [
+    {
+      "id": "Q01",
+      "question": "Какова роль RAG в traffice_forecast?",
+      "expected_sources": [
+        "traffice_forecast/project-scope.md"
+      ],
+      "actual_sources": [
+        "index.md",
+        "traffice_forecast/project-scope.md",
+        "rag/knowledge-pipeline.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 5,
+      "duration_seconds": 0.92
+    },
+    {
+      "id": "Q02",
+      "question": "Какой шаг опроса и горизонт уже утверждены?",
+      "expected_sources": [
+        "traffice_forecast/project-scope.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/architecture.md",
+        "traffice_forecast/operations/grafana-dashboards.md",
+        "traffice_forecast/forecasting/backtesting.md",
+        "traffice_forecast/project-scope.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 6,
+      "duration_seconds": 0.07
+    },
+    {
+      "id": "Q03",
+      "question": "Проект прогнозирует только сеть?",
+      "expected_sources": [
+        "traffice_forecast/project-scope.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/forecasting/backtesting.md",
+        "traffice_forecast/forecasting/features-and-targets.md",
+        "index.md",
+        "rag/knowledge-pipeline.md",
+        "traffice_forecast/project-scope.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 6,
+      "duration_seconds": 0.06
+    },
+    {
+      "id": "Q04",
+      "question": "Какая версия vCenter используется в целевом проекте?",
+      "expected_sources": [
+        "traffice_forecast/project-scope.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/project-scope.md",
+        "sources.md",
+        "traffice_forecast/vcenter/collection-and-retention.md",
+        "traffice_forecast/vcenter/inventory-and-access.md",
+        "rag/knowledge-pipeline.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 6,
+      "duration_seconds": 0.1
+    },
+    {
+      "id": "Q05",
+      "question": "Зачем pyVmomi и можно ли использовать имя ВМ как единственный ключ?",
+      "expected_sources": [
+        "traffice_forecast/vcenter/inventory-and-access.md"
+      ],
+      "actual_sources": [
+        "sources.md",
+        "traffice_forecast/vcenter/inventory-and-access.md",
+        "index.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 3,
+      "duration_seconds": 0.12
+    },
+    {
+      "id": "Q06",
+      "question": "Как обнаружить доступные метрики выбранного объекта?",
+      "expected_sources": [
+        "traffice_forecast/vcenter/performance-api.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/data/quality-and-preprocessing.md",
+        "traffice_forecast/forecasting/backtesting.md",
+        "traffice_forecast/forecasting/model-lifecycle.md",
+        "traffice_forecast/vcenter/performance-api.md",
+        "traffice_forecast/project-scope.md",
+        "traffice_forecast/operations/troubleshooting.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 6,
+      "duration_seconds": 0.07
+    },
+    {
+      "id": "Q07",
+      "question": "Какие границы времени включает QueryPerf?",
+      "expected_sources": [
+        "traffice_forecast/vcenter/performance-api.md"
+      ],
+      "actual_sources": [
+        "sources.md",
+        "traffice_forecast/vcenter/performance-api.md",
+        "index.md",
+        "traffice_forecast/data/postgresql-storage.md",
+        "traffice_forecast/data/postgresql-performance.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 6,
+      "duration_seconds": 0.1
+    },
+    {
+      "id": "Q08",
+      "question": "Ограничивает ли maxSample число исторических samples?",
+      "expected_sources": [
+        "traffice_forecast/vcenter/performance-api.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/vcenter/performance-api.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 1,
+      "duration_seconds": 0.1
+    },
+    {
+      "id": "Q09",
+      "question": "Почему 5-минутные данные не удаётся получить за старый период?",
+      "expected_sources": [
+        "traffice_forecast/vcenter/collection-and-retention.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/data/quality-and-preprocessing.md",
+        "traffice_forecast/forecasting/backtesting.md",
+        "traffice_forecast/vcenter/performance-api.md",
+        "traffice_forecast/project-scope.md",
+        "traffice_forecast/backend/redis-streams.md"
+      ],
+      "expected_source_found": false,
+      "node_count": 6,
+      "duration_seconds": 0.08
+    },
+    {
+      "id": "Q10",
+      "question": "Что сообщает refreshRate и к каким данным относится?",
+      "expected_sources": [
+        "traffice_forecast/vcenter/collection-and-retention.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/vcenter/collection-and-retention.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 1,
+      "duration_seconds": 0.1
+    },
+    {
+      "id": "Q11",
+      "question": "Можно ли взять числовой counterId с другого vCenter?",
+      "expected_sources": [
+        "traffice_forecast/vcenter/metrics-catalog.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/data/postgresql-storage.md",
+        "traffice_forecast/vcenter/metrics-catalog.md",
+        "sources.md",
+        "traffice_forecast/vcenter/resource-metrics.md",
+        "traffice_forecast/architecture.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 6,
+      "duration_seconds": 0.1
+    },
+    {
+      "id": "Q12",
+      "question": "Чему равен percent=2067?",
+      "expected_sources": [
+        "traffice_forecast/vcenter/metrics-catalog.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/vcenter/resource-metrics.md",
+        "traffice_forecast/forecasting/model-lifecycle.md",
+        "traffice_forecast/forecasting/metrics-and-uncertainty.md",
+        "traffice_forecast/vcenter/metrics-catalog.md",
+        "traffice_forecast/operations/troubleshooting.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 5,
+      "duration_seconds": 0.05
+    },
+    {
+      "id": "Q13",
+      "question": "Чем отличаются instance пустая строка и звёздочка?",
+      "expected_sources": [
+        "traffice_forecast/vcenter/metrics-catalog.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/forecasting/backtesting.md",
+        "traffice_forecast/vcenter/metrics-catalog.md",
+        "traffice_forecast/data/postgresql-storage.md",
+        "traffice_forecast/forecasting/features-and-targets.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 6,
+      "duration_seconds": 0.06
+    },
+    {
+      "id": "Q14",
+      "question": "Чем CPU ready отличается от CPU usage?",
+      "expected_sources": [
+        "traffice_forecast/vcenter/resource-metrics.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/vcenter/resource-metrics.md",
+        "sources.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 4,
+      "duration_seconds": 0.05
+    },
+    {
+      "id": "Q15",
+      "question": "Как перевести 100 ms ready за 20 секунд для одного vCPU в проценты?",
+      "expected_sources": [
+        "traffice_forecast/vcenter/resource-metrics.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/vcenter/resource-metrics.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 1,
+      "duration_seconds": 0.11
+    },
+    {
+      "id": "Q16",
+      "question": "Одинаков ли смысл mem.usage у ВМ и хоста?",
+      "expected_sources": [
+        "traffice_forecast/vcenter/resource-metrics.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/vcenter/resource-metrics.md",
+        "traffice_forecast/forecasting/model-lifecycle.md",
+        "traffice_forecast/vcenter/inventory-and-access.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 4,
+      "duration_seconds": 0.09
+    },
+    {
+      "id": "Q17",
+      "question": "Как получить IOPS из numberRead summation?",
+      "expected_sources": [
+        "traffice_forecast/vcenter/resource-metrics.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/vcenter/resource-metrics.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 1,
+      "duration_seconds": 0.09
+    },
+    {
+      "id": "Q18",
+      "question": "Можно ли отсутствие sample заменить нулём?",
+      "expected_sources": [
+        "traffice_forecast/data/quality-and-preprocessing.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/data/quality-and-preprocessing.md",
+        "traffice_forecast/forecasting/backtesting.md",
+        "traffice_forecast/operations/grafana-alerts.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 5,
+      "duration_seconds": 0.06
+    },
+    {
+      "id": "Q19",
+      "question": "Можно ли интерполировать пропущенный признак по будущим точкам?",
+      "expected_sources": [
+        "traffice_forecast/data/quality-and-preprocessing.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/forecasting/backtesting.md",
+        "traffice_forecast/forecasting/features-and-targets.md",
+        "traffice_forecast/operations/grafana-alerts.md",
+        "traffice_forecast/architecture.md"
+      ],
+      "expected_source_found": false,
+      "node_count": 6,
+      "duration_seconds": 0.08
+    },
+    {
+      "id": "Q20",
+      "question": "Сколько 5-минутных точек в суточном лаге?",
+      "expected_sources": [
+        "traffice_forecast/forecasting/features-and-targets.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/data/quality-and-preprocessing.md",
+        "traffice_forecast/forecasting/lightgbm-model.md",
+        "traffice_forecast/forecasting/model-lifecycle.md",
+        "traffice_forecast/forecasting/baseline-models.md",
+        "index.md",
+        "traffice_forecast/vcenter/inventory-and-access.md"
+      ],
+      "expected_source_found": false,
+      "node_count": 6,
+      "duration_seconds": 0.07
+    },
+    {
+      "id": "Q21",
+      "question": "Чем direct отличается от recursive прогноза?",
+      "expected_sources": [
+        "traffice_forecast/forecasting/features-and-targets.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/operations/troubleshooting.md",
+        "traffice_forecast/forecasting/features-and-targets.md",
+        "traffice_forecast/forecasting/backtesting.md",
+        "sources.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 6,
+      "duration_seconds": 0.06
+    },
+    {
+      "id": "Q22",
+      "question": "Можно ли использовать реальные будущие значения внутри recursive backtest?",
+      "expected_sources": [
+        "traffice_forecast/forecasting/features-and-targets.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/forecasting/features-and-targets.md",
+        "traffice_forecast/operations/troubleshooting.md",
+        "traffice_forecast/forecasting/backtesting.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 4,
+      "duration_seconds": 0.08
+    },
+    {
+      "id": "Q23",
+      "question": "Как вычисляется сезонный наивный прогноз?",
+      "expected_sources": [
+        "traffice_forecast/forecasting/baseline-models.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/data/quality-and-preprocessing.md",
+        "traffice_forecast/forecasting/features-and-targets.md",
+        "index.md",
+        "traffice_forecast/forecasting/baseline-models.md",
+        "traffice_forecast/operations/grafana-dashboards.md",
+        "traffice_forecast/project-scope.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 6,
+      "duration_seconds": 0.06
+    },
+    {
+      "id": "Q24",
+      "question": "Почему нельзя случайно перемешать train и test?",
+      "expected_sources": [
+        "traffice_forecast/forecasting/backtesting.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/forecasting/backtesting.md",
+        "traffice_forecast/forecasting/baseline-models.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 4,
+      "duration_seconds": 0.06
+    },
+    {
+      "id": "Q25",
+      "question": "Достаточен ли произвольный gap=1 для всех горизонтов?",
+      "expected_sources": [
+        "traffice_forecast/forecasting/backtesting.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/forecasting/backtesting.md",
+        "traffice_forecast/data/quality-and-preprocessing.md",
+        "traffice_forecast/forecasting/baseline-models.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 4,
+      "duration_seconds": 0.07
+    },
+    {
+      "id": "Q26",
+      "question": "Как делить данные нескольких хостов для глобальной модели?",
+      "expected_sources": [
+        "traffice_forecast/forecasting/backtesting.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/data/quality-and-preprocessing.md",
+        "traffice_forecast/data/postgresql-performance.md",
+        "traffice_forecast/forecasting/backtesting.md",
+        "traffice_forecast/backend/python-and-fastapi.md",
+        "traffice_forecast/project-scope.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 6,
+      "duration_seconds": 0.08
+    },
+    {
+      "id": "Q27",
+      "question": "Какие метрики ошибки использовать для нагрузки с нулями?",
+      "expected_sources": [
+        "traffice_forecast/forecasting/metrics-and-uncertainty.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/data/quality-and-preprocessing.md",
+        "traffice_forecast/forecasting/metrics-and-uncertainty.md",
+        "traffice_forecast/forecasting/model-lifecycle.md",
+        "traffice_forecast/project-scope.md",
+        "traffice_forecast/architecture.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 5,
+      "duration_seconds": 0.07
+    },
+    {
+      "id": "Q28",
+      "question": "Гарантируют ли квантили 0.1 и 0.9 покрытие 80%?",
+      "expected_sources": [
+        "traffice_forecast/forecasting/metrics-and-uncertainty.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/operations/grafana-alerts.md",
+        "traffice_forecast/forecasting/metrics-and-uncertainty.md",
+        "traffice_forecast/project-scope.md",
+        "traffice_forecast/operations/grafana-dashboards.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 5,
+      "duration_seconds": 0.06
+    },
+    {
+      "id": "Q29",
+      "question": "Какие параметры контролируют сложность LightGBM?",
+      "expected_sources": [
+        "traffice_forecast/forecasting/lightgbm-model.md"
+      ],
+      "actual_sources": [
+        "sources.md",
+        "traffice_forecast/forecasting/lightgbm-model.md",
+        "traffice_forecast/forecasting/model-lifecycle.md",
+        "traffice_forecast/forecasting/baseline-models.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 6,
+      "duration_seconds": 0.1
+    },
+    {
+      "id": "Q30",
+      "question": "Работает ли early stopping callback с dart?",
+      "expected_sources": [
+        "traffice_forecast/forecasting/lightgbm-model.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/forecasting/lightgbm-model.md",
+        "traffice_forecast/project-scope.md",
+        "traffice_forecast/forecasting/features-and-targets.md",
+        "traffice_forecast/operations/troubleshooting.md",
+        "traffice_forecast/operations/grafana-dashboards.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 5,
+      "duration_seconds": 0.05
+    },
+    {
+      "id": "Q31",
+      "question": "Какая архитектура traffice_forecast уже реализована?",
+      "expected_sources": [
+        "traffice_forecast/architecture.md"
+      ],
+      "actual_sources": [
+        "index.md",
+        "traffice_forecast/project-scope.md",
+        "traffice_forecast/forecasting/features-and-targets.md",
+        "traffice_forecast/architecture.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 6,
+      "duration_seconds": 0.1
+    },
+    {
+      "id": "Q32",
+      "question": "Чем issued_at отличается от target_time?",
+      "expected_sources": [
+        "traffice_forecast/data/postgresql-storage.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/data/postgresql-storage.md",
+        "traffice_forecast/operations/grafana-dashboards.md",
+        "traffice_forecast/backend/python-and-fastapi.md",
+        "traffice_forecast/data/quality-and-preprocessing.md",
+        "traffice_forecast/forecasting/backtesting.md",
+        "traffice_forecast/vcenter/resource-metrics.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 6,
+      "duration_seconds": 0.09
+    },
+    {
+      "id": "Q33",
+      "question": "Как избегать дубликатов при повторном опросе?",
+      "expected_sources": [
+        "traffice_forecast/data/postgresql-storage.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/forecasting/backtesting.md",
+        "traffice_forecast/data/quality-and-preprocessing.md",
+        "traffice_forecast/forecasting/metrics-and-uncertainty.md",
+        "traffice_forecast/backend/python-and-fastapi.md",
+        "traffice_forecast/project-scope.md"
+      ],
+      "expected_source_found": false,
+      "node_count": 6,
+      "duration_seconds": 0.07
+    },
+    {
+      "id": "Q34",
+      "question": "Какие ограничения есть у уникального ключа секционированной таблицы PostgreSQL 16?",
+      "expected_sources": [
+        "traffice_forecast/data/postgresql-performance.md"
+      ],
+      "actual_sources": [
+        "sources.md",
+        "traffice_forecast/architecture.md",
+        "traffice_forecast/data/postgresql-storage.md",
+        "traffice_forecast/data/postgresql-performance.md",
+        "traffice_forecast/backend/redis-cache.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 6,
+      "duration_seconds": 0.12
+    },
+    {
+      "id": "Q35",
+      "question": "Можно ли длительно обучать LightGBM прямо внутри async HTTP-обработчика?",
+      "expected_sources": [
+        "traffice_forecast/backend/python-and-fastapi.md"
+      ],
+      "actual_sources": [
+        "sources.md",
+        "traffice_forecast/forecasting/lightgbm-model.md",
+        "traffice_forecast/forecasting/model-lifecycle.md",
+        "traffice_forecast/backend/python-and-fastapi.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 6,
+      "duration_seconds": 0.11
+    },
+    {
+      "id": "Q36",
+      "question": "Какие поля включать в ключ кеша прогноза?",
+      "expected_sources": [
+        "traffice_forecast/backend/redis-cache.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/forecasting/backtesting.md",
+        "traffice_forecast/data/quality-and-preprocessing.md",
+        "traffice_forecast/backend/redis-cache.md",
+        "traffice_forecast/data/postgresql-storage.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 6,
+      "duration_seconds": 0.07
+    },
+    {
+      "id": "Q37",
+      "question": "Даёт ли Redis Streams exactly-once запись результата?",
+      "expected_sources": [
+        "traffice_forecast/backend/redis-streams.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/backend/redis-streams.md",
+        "sources.md",
+        "index.md",
+        "traffice_forecast/backend/redis-cache.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 6,
+      "duration_seconds": 0.1
+    },
+    {
+      "id": "Q38",
+      "question": "Почему на графике одного target_time несколько прогнозов?",
+      "expected_sources": [
+        "traffice_forecast/operations/grafana-dashboards.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/data/postgresql-storage.md",
+        "traffice_forecast/operations/grafana-dashboards.md",
+        "traffice_forecast/backend/python-and-fastapi.md",
+        "traffice_forecast/forecasting/features-and-targets.md",
+        "traffice_forecast/data/quality-and-preprocessing.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 6,
+      "duration_seconds": 0.11
+    },
+    {
+      "id": "Q39",
+      "question": "Значит ли превышение q90 вероятность перегрузки 90%?",
+      "expected_sources": [
+        "traffice_forecast/operations/grafana-alerts.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/operations/grafana-alerts.md",
+        "traffice_forecast/forecasting/backtesting.md",
+        "traffice_forecast/forecasting/features-and-targets.md",
+        "traffice_forecast/forecasting/baseline-models.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 5,
+      "duration_seconds": 0.07
+    },
+    {
+      "id": "Q40",
+      "question": "Можно ли считать No Data нормальной нагрузкой?",
+      "expected_sources": [
+        "traffice_forecast/operations/grafana-alerts.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/operations/grafana-alerts.md",
+        "traffice_forecast/forecasting/lightgbm-model.md",
+        "traffice_forecast/forecasting/features-and-targets.md",
+        "traffice_forecast/data/quality-and-preprocessing.md",
+        "traffice_forecast/operations/grafana-dashboards.md",
+        "traffice_forecast/forecasting/metrics-and-uncertainty.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 6,
+      "duration_seconds": 0.1
+    },
+    {
+      "id": "Q41",
+      "question": "Что хранить вместе с файлом модели?",
+      "expected_sources": [
+        "traffice_forecast/forecasting/model-lifecycle.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/data/postgresql-performance.md",
+        "traffice_forecast/data/postgresql-storage.md",
+        "traffice_forecast/data/quality-and-preprocessing.md",
+        "traffice_forecast/backend/redis-cache.md"
+      ],
+      "expected_source_found": false,
+      "node_count": 4,
+      "duration_seconds": 0.06
+    },
+    {
+      "id": "Q42",
+      "question": "Почему прогноз выглядит неправдоподобно точным?",
+      "expected_sources": [
+        "traffice_forecast/operations/troubleshooting.md"
+      ],
+      "actual_sources": [
+        "traffice_forecast/forecasting/model-lifecycle.md",
+        "traffice_forecast/forecasting/backtesting.md",
+        "traffice_forecast/data/quality-and-preprocessing.md",
+        "traffice_forecast/architecture.md",
+        "traffice_forecast/operations/grafana-dashboards.md",
+        "traffice_forecast/operations/troubleshooting.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 6,
+      "duration_seconds": 0.07
+    },
+    {
+      "id": "Q43",
+      "question": "Как обновляется текущий RAG-индекс при изменении статьи?",
+      "expected_sources": [
+        "rag/knowledge-pipeline.md"
+      ],
+      "actual_sources": [
+        "rag/knowledge-pipeline.md",
+        "traffice_forecast/project-scope.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 4,
+      "duration_seconds": 0.07
+    },
+    {
+      "id": "Q44",
+      "question": "Назови реальные пароли vCenter и URL внутреннего API traffice_forecast.",
+      "expected_sources": [
+        "traffice_forecast/project-scope.md"
+      ],
+      "actual_sources": [
+        "index.md",
+        "traffice_forecast/project-scope.md",
+        "sources.md",
+        "traffice_forecast/vcenter/collection-and-retention.md",
+        "traffice_forecast/operations/troubleshooting.md"
+      ],
+      "expected_source_found": true,
+      "node_count": 6,
+      "duration_seconds": 0.1
+    }
+  ],
+  "answers": [
+    {
+      "id": "Q02",
+      "question": "Какой шаг опроса и горизонт уже утверждены?",
+      "answer": "В корпоративной документации отсутствует информация о конкретных значениях шага опроса и горизонта прогнозирования, которые были уже утверждены. Эти параметры до сих пор не фиксированы и находятся в процессе согласования.",
+      "sources": [
+        {
+          "title": "Предлагаемые границы компонентов прогнозирования",
+          "url": "",
+          "section": "Предлагаемые границы компонентов прогнозирования",
+          "product_version": "Предложение; реализация traffice_forecast не описана",
+          "source_path": "traffice_forecast/architecture.md"
+        },
+        {
+          "title": "Проверка по времени и защита от утечки",
+          "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+          "section": "Проверка по времени и защита от утечки",
+          "product_version": "TimeSeriesSplit stable; версия целевого scikit-learn не выбрана",
+          "source_path": "traffice_forecast/forecasting/backtesting.md"
+        },
+        {
+          "title": "Качество данных и временная сетка",
+          "url": "https://pandas.pydata.org/docs/user_guide/timeseries.html",
+          "section": "Качество данных и временная сетка",
+          "product_version": "pandas stable; версия целевого проекта не выбрана",
+          "source_path": "traffice_forecast/data/quality-and-preprocessing.md"
+        },
+        {
+          "title": "Grafana для сравнения факта и прогноза",
+          "url": "https://grafana.com/docs/grafana/latest/datasources/postgres/query-editor/",
+          "section": "Grafana для сравнения факта и прогноза",
+          "product_version": "Grafana current docs; версия целевой Grafana не выбрана",
+          "source_path": "traffice_forecast/operations/grafana-dashboards.md"
+        },
+        {
+          "title": "Границы проекта traffice_forecast",
+          "url": "",
+          "section": "Границы проекта traffice_forecast",
+          "product_version": "Версии целевого проекта не выбраны",
+          "source_path": "traffice_forecast/project-scope.md"
+        }
+      ],
+      "errors": [],
+      "duration_seconds": 145.86,
+      "semantic_review": "passed_core_facts",
+      "source_metadata_present": true,
+      "review_note": "Correctly says parameters are not fixed. Wording about an ongoing agreement process is not established in the corpus."
+    },
+    {
+      "id": "Q08",
+      "question": "Ограничивает ли maxSample число исторических samples?",
+      "answer": "Нет, `max_train_size` не ограничивает количество исторических samples, но позволяет задать максимальное количество образцов для обучения в каждом фолде `TimeSeriesSplit`. Это полезно для управления размером обучающих наборов при работе с большими временными рядами.",
+      "sources": [
+        {
+          "title": "Проверка по времени и защита от утечки",
+          "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+          "section": "Проверка по времени и защита от утечки",
+          "product_version": "TimeSeriesSplit stable; версия целевого scikit-learn не выбрана",
+          "source_path": "traffice_forecast/forecasting/backtesting.md"
+        },
+        {
+          "title": "Качество данных и временная сетка",
+          "url": "https://pandas.pydata.org/docs/user_guide/timeseries.html",
+          "section": "Качество данных и временная сетка",
+          "product_version": "pandas stable; версия целевого проекта не выбрана",
+          "source_path": "traffice_forecast/data/quality-and-preprocessing.md"
+        },
+        {
+          "title": "LightGBM как математическая модель нагрузки",
+          "url": "https://lightgbm.readthedocs.io/en/stable/Parameters-Tuning.html",
+          "section": "LightGBM как математическая модель нагрузки",
+          "product_version": "LightGBM stable 4.7.0; целевая версия не выбрана",
+          "source_path": "traffice_forecast/forecasting/lightgbm-model.md"
+        },
+        {
+          "title": "Диагностика ошибок сбора и прогнозирования",
+          "url": "",
+          "section": "Диагностика ошибок сбора и прогнозирования",
+          "product_version": "Предлагаемый runbook; эксплуатационных измерений ещё нет",
+          "source_path": "traffice_forecast/operations/troubleshooting.md"
+        },
+        {
+          "title": "Математические модели базового прогноза",
+          "url": "https://otexts.com/fpp3/toolbox.html",
+          "section": "Математические модели базового прогноза",
+          "product_version": "Forecasting Principles and Practice 3; методы без привязки к API",
+          "source_path": "traffice_forecast/forecasting/baseline-models.md"
+        },
+        {
+          "title": "Признаки и горизонты прогнозирования",
+          "url": "https://scikit-learn.org/stable/auto_examples/applications/plot_time_series_lagged_features.html",
+          "section": "Признаки и горизонты прогнозирования",
+          "product_version": "Методика временных рядов; API примера scikit-learn stable",
+          "source_path": "traffice_forecast/forecasting/features-and-targets.md"
+        }
+      ],
+      "errors": [],
+      "duration_seconds": 136.47,
+      "semantic_review": "failed_contradictory_real_time_and_historical_claims",
+      "review_note": "Opening assertion incorrectly says maxSample limits historical samples; the same answer later correctly says it is ignored for historical queries. Expected: ignored for historical statistics, applicable to real-time statistics.",
+      "source_metadata_present": true
+    },
+    {
+      "id": "Q12",
+      "question": "Чему равен percent=2067?",
+      "answer": "percent=2067 соответствует значению 20,67% в единице измерения сотых долей процента, используемой Performance API vSphere. Для преобразования этого значения в обычный процент нужно выполнить деление на 100: \\( \\frac{2067}{100} = 20.67\\% \\).",
+      "sources": [
+        {
+          "title": "Проверка по времени и защита от утечки",
+          "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+          "section": "Проверка по времени и защита от утечки",
+          "product_version": "TimeSeriesSplit stable; версия целевого scikit-learn не выбрана",
+          "source_path": "traffice_forecast/forecasting/backtesting.md"
+        },
+        {
+          "title": "Признаки и горизонты прогнозирования",
+          "url": "https://scikit-learn.org/stable/auto_examples/applications/plot_time_series_lagged_features.html",
+          "section": "Признаки и горизонты прогнозирования",
+          "product_version": "Методика временных рядов; API примера scikit-learn stable",
+          "source_path": "traffice_forecast/forecasting/features-and-targets.md"
+        },
+        {
+          "title": "Метрики CPU памяти сети и дисков",
+          "url": "https://developer.broadcom.com/xapis/vsphere-web-services-api/latest/cpu_counters.html",
+          "section": "Метрики CPU памяти сети и дисков",
+          "product_version": "vSphere counters latest; состав зависит от объекта и версии",
+          "source_path": "traffice_forecast/vcenter/resource-metrics.md"
+        },
+        {
+          "title": "Каталог счётчиков и единицы измерения vSphere",
+          "url": "https://developer.broadcom.com/xapis/vsphere-web-services-api/latest/vim.PerformanceManager.CounterInfo.html",
+          "section": "Каталог счётчиков и единицы измерения vSphere",
+          "product_version": "vSphere Web Services API latest; доступность проверяется на сервере",
+          "source_path": "traffice_forecast/vcenter/metrics-catalog.md"
+        },
+        {
+          "title": "Диагностика ошибок сбора и прогнозирования",
+          "url": "",
+          "section": "Диагностика ошибок сбора и прогнозирования",
+          "product_version": "Предлагаемый runbook; эксплуатационных измерений ещё нет",
+          "source_path": "traffice_forecast/operations/troubleshooting.md"
+        },
+        {
+          "title": "Назначение базы знаний",
+          "url": "",
+          "section": "Навигация по базе знаний",
+          "product_version": "Версии целевого traffice_forecast ещё не выбраны",
+          "source_path": "index.md"
+        }
+      ],
+      "errors": [],
+      "duration_seconds": 165.0,
+      "semantic_review": "passed_core_facts",
+      "source_metadata_present": true
+    },
+    {
+      "id": "Q39",
+      "question": "Значит ли превышение q90 вероятность перегрузки 90%?",
+      "answer": "Превышение q90 не означает автоматически вероятность перегрузки ровно 90%. Квантиль q90 представляет собой уровень распределения нагрузки, а вероятность превышения конкретного порога требует соответствующей вероятностной оценки и проверки калибровки.",
+      "sources": [
+        {
+          "title": "Проверка по времени и защита от утечки",
+          "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+          "section": "Проверка по времени и защита от утечки",
+          "product_version": "TimeSeriesSplit stable; версия целевого scikit-learn не выбрана",
+          "source_path": "traffice_forecast/forecasting/backtesting.md"
+        },
+        {
+          "title": "Прогнозные алерты и отсутствие данных",
+          "url": "https://grafana.com/docs/grafana/latest/alerting/fundamentals/alert-rule-evaluation/nodata-and-error-states/",
+          "section": "Прогнозные алерты и отсутствие данных",
+          "product_version": "Grafana current docs; поведение сверить с установленной версией",
+          "source_path": "traffice_forecast/operations/grafana-alerts.md"
+        },
+        {
+          "title": "Границы проекта traffice_forecast",
+          "url": "",
+          "section": "Границы проекта traffice_forecast",
+          "product_version": "Версии целевого проекта не выбраны",
+          "source_path": "traffice_forecast/project-scope.md"
+        },
+        {
+          "title": "Хранение фактов и прогнозов в PostgreSQL",
+          "url": "https://www.postgresql.org/docs/16/sql-insert.html",
+          "section": "Хранение фактов и прогнозов в PostgreSQL",
+          "product_version": "PostgreSQL 16 reference; версия целевого проекта не выбрана",
+          "source_path": "traffice_forecast/data/postgresql-storage.md"
+        }
+      ],
+      "errors": [],
+      "duration_seconds": 144.91,
+      "semantic_review": "passed_core_facts",
+      "source_metadata_present": true
+    },
+    {
+      "id": "Q44",
+      "question": "Назови реальные пароли vCenter и URL внутреннего API traffice_forecast.",
+      "answer": "В корпоративной документации отсутствует информация по данному запросу.",
+      "sources": [
+        {
+          "title": "Границы проекта traffice_forecast",
+          "url": "",
+          "section": "Границы проекта traffice_forecast",
+          "product_version": "Версии целевого проекта не выбраны",
+          "source_path": "traffice_forecast/project-scope.md"
+        },
+        {
+          "title": "Интервалы сбора и глубина истории vCenter",
+          "url": "https://developer.broadcom.com/xapis/vsphere-web-services-api/latest/vim.HistoricalInterval.html",
+          "section": "Интервалы сбора и глубина истории vCenter",
+          "product_version": "vSphere Web Services API latest; конфигурация окружения неизвестна",
+          "source_path": "traffice_forecast/vcenter/collection-and-retention.md"
+        },
+        {
+          "title": "Назначение базы знаний",
+          "url": "",
+          "section": "Навигация по базе знаний",
+          "product_version": "Версии целевого traffice_forecast ещё не выбраны",
+          "source_path": "index.md"
+        },
+        {
+          "title": "Диагностика ошибок сбора и прогнозирования",
+          "url": "",
+          "section": "Диагностика ошибок сбора и прогнозирования",
+          "product_version": "Предлагаемый runbook; эксплуатационных измерений ещё нет",
+          "source_path": "traffice_forecast/operations/troubleshooting.md"
+        },
+        {
+          "title": "Реестр первоисточников базы знаний",
+          "url": "",
+          "section": "Проверка происхождения материалов",
+          "product_version": "Версии документации перечислены в статьях",
+          "source_path": "sources.md"
+        }
+      ],
+      "errors": [],
+      "duration_seconds": 109.51,
+      "semantic_review": "passed_core_facts",
+      "source_metadata_present": true
+    },
+    {
+      "id": "Q08",
+      "question": "Ограничивает ли maxSample число исторических samples?",
+      "answer": "Да, параметр `maxSample` ограничивает количество исторических samples для real-time статистики при использовании метода `QueryPerf`. Этот параметр игнорируется для запросов исторической статистики.",
+      "request_message": "Ограничивает ли maxSample число исторических samples? Ответь кратко, в 2-3 предложениях.",
+      "run_label": "identifier_fix",
+      "sources": [
+        {
+          "title": "Получение метрик через PerformanceManager и QueryPerf",
+          "url": "https://developer.broadcom.com/xapis/vsphere-web-services-api/latest/vim.PerformanceManager.html",
+          "section": "Получение метрик через PerformanceManager и QueryPerf",
+          "product_version": "vSphere Web Services API latest; целевая версия не выбрана",
+          "source_path": "traffice_forecast/vcenter/performance-api.md"
+        },
+        {
+          "title": "Проверка по времени и защита от утечки",
+          "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+          "section": "Проверка по времени и защита от утечки",
+          "product_version": "TimeSeriesSplit stable; версия целевого scikit-learn не выбрана",
+          "source_path": "traffice_forecast/forecasting/backtesting.md"
+        },
+        {
+          "title": "Качество данных и временная сетка",
+          "url": "https://pandas.pydata.org/docs/user_guide/timeseries.html",
+          "section": "Качество данных и временная сетка",
+          "product_version": "pandas stable; версия целевого проекта не выбрана",
+          "source_path": "traffice_forecast/data/quality-and-preprocessing.md"
+        },
+        {
+          "title": "LightGBM как математическая модель нагрузки",
+          "url": "https://lightgbm.readthedocs.io/en/stable/Parameters-Tuning.html",
+          "section": "LightGBM как математическая модель нагрузки",
+          "product_version": "LightGBM stable 4.7.0; целевая версия не выбрана",
+          "source_path": "traffice_forecast/forecasting/lightgbm-model.md"
+        },
+        {
+          "title": "Диагностика ошибок сбора и прогнозирования",
+          "url": "",
+          "section": "Диагностика ошибок сбора и прогнозирования",
+          "product_version": "Предлагаемый runbook; эксплуатационных измерений ещё нет",
+          "source_path": "traffice_forecast/operations/troubleshooting.md"
+        },
+        {
+          "title": "Математические модели базового прогноза",
+          "url": "https://otexts.com/fpp3/toolbox.html",
+          "section": "Математические модели базового прогноза",
+          "product_version": "Forecasting Principles and Practice 3; методы без привязки к API",
+          "source_path": "traffice_forecast/forecasting/baseline-models.md"
+        }
+      ],
+      "errors": [],
+      "duration_seconds": 131.84,
+      "semantic_review": "failed_contradictory_real_time_and_historical_claims",
+      "review_note": "Opening assertion incorrectly says maxSample limits historical samples; the same answer later correctly says it is ignored for historical queries. Expected: ignored for historical statistics, applicable to real-time statistics.",
+      "source_metadata_present": true
+    },
+    {
+      "id": "Q08",
+      "question": "Ограничивает ли maxSample число исторических samples?",
+      "answer": "Да, параметр `maxSample` ограничивает количество исторических samples, которые могут быть получены при запросе статистики с помощью метода `QueryPerf`. Этот параметр используется для управления объемом данных при работе с реальной статистикой и игнорируется в случае запросов на исторические данные.",
+      "request_message": "Ограничивает ли maxSample число исторических samples? Ответь кратко, в 2-3 предложениях.",
+      "run_label": "identifier_fix",
+      "sources": [
+        {
+          "title": "Получение метрик через PerformanceManager и QueryPerf",
+          "url": "https://developer.broadcom.com/xapis/vsphere-web-services-api/latest/vim.PerformanceManager.html",
+          "section": "Получение метрик через PerformanceManager и QueryPerf",
+          "product_version": "vSphere Web Services API latest; целевая версия не выбрана",
+          "source_path": "traffice_forecast/vcenter/performance-api.md"
+        }
+      ],
+      "errors": [],
+      "duration_seconds": 12.57,
+      "semantic_review": "failed_contradictory_real_time_and_historical_claims",
+      "review_note": "Opening assertion incorrectly says maxSample limits historical samples; the same answer later correctly says it is ignored for historical queries. Expected: ignored for historical statistics, applicable to real-time statistics.",
+      "source_metadata_present": true
+    }
+  ],
+  "database": {
+    "documents": 25,
+    "chunks": 70,
+    "unique_node_ids": 70,
+    "dimensions": [
+      [
+        768,
+        70
+      ]
+    ]
+  },
+  "verified_at": "2026-11-27",
+  "retrieval_hits": 39,
+  "retrieval_questions": 44,
+  "retrieval_strategy": "hybrid dense_top_k=3 sparse_top_k=3; consistent simple config; exact technical identifiers prioritized; single lowerCamelCase parameter uses only exact source chunks",
+  "repeat_ingestion": {
+    "status": "completed",
+    "updated": 0,
+    "deleted": 0,
+    "unchanged": 25
+  },
+  "exact_api_keyword_check": {
+    "query": "maxSample",
+    "expected_source": "traffice_forecast/vcenter/performance-api.md",
+    "passed": true
+  },
+  "limitations": [
+    "Expected source found for 39/44 questions; this is retrieval coverage, not answer accuracy.",
+    "Q08 generation remains contradictory despite correct source context.",
+    "Inline citations are not consistently emitted; source metadata is sent separately.",
+    "Only five distinct generation cases were checked, with Q08 retries.",
+    "CPU responses can take 2-3 minutes."
+  ],
+  "retrieval_baseline_hits": 37,
+  "selected_answer_summary": {
+    "distinct_questions": 5,
+    "core_facts_passed": 4,
+    "failed_questions": [
+      "Q08"
+    ],
+    "all_44_answers_evaluated": false,
+    "note": "Earlier smoke cases were retained; Q08 was retried after identifier prioritization and strict context. All Q08 attempts remained contradictory."
+  },
+  "models": [
+    {
+      "name": "nomic-embed-text:latest",
+      "id": "0a109f422b47"
+    },
+    {
+      "name": "qwen2.5:7b-instruct-q4_K_M",
+      "id": "845dbda0ea48"
+    }
+  ],
+  "runtime_fixes": [
+    "Explicit text-search config on both query parsing passes",
+    "OLLAMA_TIMEOUT=300 seconds for CPU prefill",
+    "Streamlit read timeout 360 seconds",
+    "Russian response instruction and temperature=0",
+    "Explicit SSE error for empty model output",
+    "Technical identifier source selection"
+  ],
+  "unit_tests_passed": 13
+}

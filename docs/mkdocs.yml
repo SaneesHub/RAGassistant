@@ -1,0 +1,35 @@
+site_name: DevOps RAG Knowledge Base
+docs_dir: docs
+nav:
+  - О базе знаний: index.md
+  - P0 Основа:
+      - Границы проекта: traffice_forecast/project-scope.md
+      - vCenter:
+          - Инвентарь и pyVmomi: traffice_forecast/vcenter/inventory-and-access.md
+          - Performance API: traffice_forecast/vcenter/performance-api.md
+          - Интервалы и история: traffice_forecast/vcenter/collection-and-retention.md
+          - Каталог метрик: traffice_forecast/vcenter/metrics-catalog.md
+          - Метрики ресурсов: traffice_forecast/vcenter/resource-metrics.md
+      - Подготовка рядов: traffice_forecast/data/quality-and-preprocessing.md
+      - Прогнозирование:
+          - Признаки и цели: traffice_forecast/forecasting/features-and-targets.md
+          - Базовые модели: traffice_forecast/forecasting/baseline-models.md
+          - Проверка по времени: traffice_forecast/forecasting/backtesting.md
+          - Метрики и интервалы: traffice_forecast/forecasting/metrics-and-uncertainty.md
+          - LightGBM: traffice_forecast/forecasting/lightgbm-model.md
+      - Конвейер RAG: rag/knowledge-pipeline.md
+  - P1 Сервис:
+      - Архитектура: traffice_forecast/architecture.md
+      - PostgreSQL:
+          - Хранение: traffice_forecast/data/postgresql-storage.md
+          - Производительность: traffice_forecast/data/postgresql-performance.md
+      - Python и FastAPI: traffice_forecast/backend/python-and-fastapi.md
+      - Redis:
+          - Кеш: traffice_forecast/backend/redis-cache.md
+          - Streams: traffice_forecast/backend/redis-streams.md
+      - Grafana:
+          - Панели: traffice_forecast/operations/grafana-dashboards.md
+          - Алерты: traffice_forecast/operations/grafana-alerts.md
+      - Жизненный цикл модели: traffice_forecast/forecasting/model-lifecycle.md
+      - Диагностика: traffice_forecast/operations/troubleshooting.md
+  - Источники: sources.md

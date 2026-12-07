@@ -1,0 +1,83 @@
+services:
+  # 1. Векторное хранилище (PostgreSQL + pgvector)
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: rag_postgres
+    restart: always
+    environment:
+      POSTGRES_USER: ${DB_USER:-devops_rag}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-rag_secure_pass}
+      POSTGRES_DB: ${DB_NAME:-knowledge_base}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    networks:
+      - rag_net
+
+  # 2. Движок локального инференса LLM
+  ollama:
+    image: ollama/ollama:latest
+    container_name: rag_ollama
+    restart: always
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_storage:/root/.ollama
+    networks:
+      - rag_net
+
+  # 3. Бэкенд API (FastAPI + LlamaIndex)
+  api:
+    build:
+      context: ./app
+      dockerfile: Dockerfile
+    container_name: rag_api
+    restart: always
+    ports:
+      - "8000:8000"
+    environment:
+      - DB_HOST=postgres
+      - DB_PORT=5432
+      - DB_USER=${DB_USER:-devops_rag}
+      - DB_PASSWORD=${DB_PASSWORD:-rag_secure_pass}
+      - DB_NAME=${DB_NAME:-knowledge_base}
+      - OLLAMA_HOST=http://ollama:11434
+      - OLLAMA_TIMEOUT=${OLLAMA_TIMEOUT:-300}
+      - DOCS_SOURCE=/app/docs_source
+    volumes:
+      - ./docs/docs:/app/docs_source:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+      ollama:
+        condition: service_started
+    networks:
+      - rag_net
+
+  # 4. Фронтенд Пользовательский интерфейс (Streamlit)
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: rag_frontend
+    restart: always
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
+    networks:
+      - rag_net
+
+volumes:
+  pgdata:
+  ollama_storage:
+
+networks:
+  rag_net:
+    driver: bridge

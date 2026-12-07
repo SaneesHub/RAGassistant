@@ -1,0 +1,575 @@
+[
+  {
+    "id": "Q01",
+    "question": "Какова роль RAG в traffice_forecast?",
+    "expected_sources": [
+      "traffice_forecast/project-scope.md"
+    ],
+    "required_facts": [
+      "RAG работает отдельно",
+      "интеграция пока не планируется"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q02",
+    "question": "Какой шаг опроса и горизонт уже утверждены?",
+    "expected_sources": [
+      "traffice_forecast/project-scope.md"
+    ],
+    "required_facts": [
+      "не зафиксированы",
+      "5 минут и 1 час — пример"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": true
+  },
+  {
+    "id": "Q03",
+    "question": "Проект прогнозирует только сеть?",
+    "expected_sources": [
+      "traffice_forecast/project-scope.md"
+    ],
+    "required_facts": [
+      "название не ограничивает задачу сетью"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q04",
+    "question": "Какая версия vCenter используется в целевом проекте?",
+    "expected_sources": [
+      "traffice_forecast/project-scope.md"
+    ],
+    "required_facts": [
+      "версия пока не выбрана"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": true
+  },
+  {
+    "id": "Q05",
+    "question": "Зачем pyVmomi и можно ли использовать имя ВМ как единственный ключ?",
+    "expected_sources": [
+      "traffice_forecast/vcenter/inventory-and-access.md"
+    ],
+    "required_facts": [
+      "Python-привязки vSphere API",
+      "имя может измениться"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q06",
+    "question": "Как обнаружить доступные метрики выбранного объекта?",
+    "expected_sources": [
+      "traffice_forecast/vcenter/performance-api.md"
+    ],
+    "required_facts": [
+      "QueryAvailablePerfMetric",
+      "объект и период"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q07",
+    "question": "Какие границы времени включает QueryPerf?",
+    "expected_sources": [
+      "traffice_forecast/vcenter/performance-api.md"
+    ],
+    "required_facts": [
+      "startTime исключается",
+      "endTime включается"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q08",
+    "question": "Ограничивает ли maxSample число исторических samples?",
+    "expected_sources": [
+      "traffice_forecast/vcenter/performance-api.md"
+    ],
+    "required_facts": [
+      "историческая статистика игнорирует maxSample"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q09",
+    "question": "Почему 5-минутные данные не удаётся получить за старый период?",
+    "expected_sources": [
+      "traffice_forecast/vcenter/collection-and-retention.md"
+    ],
+    "required_facts": [
+      "retention и агрегация",
+      "читать настройки сервера"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q10",
+    "question": "Что сообщает refreshRate и к каким данным относится?",
+    "expected_sources": [
+      "traffice_forecast/vcenter/collection-and-retention.md"
+    ],
+    "required_facts": [
+      "real-time",
+      "PerfProviderSummary"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q11",
+    "question": "Можно ли взять числовой counterId с другого vCenter?",
+    "expected_sources": [
+      "traffice_forecast/vcenter/metrics-catalog.md"
+    ],
+    "required_facts": [
+      "не универсален",
+      "каталог конкретной системы"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q12",
+    "question": "Чему равен percent=2067?",
+    "expected_sources": [
+      "traffice_forecast/vcenter/metrics-catalog.md"
+    ],
+    "required_facts": [
+      "20,67%",
+      "деление на 100"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q13",
+    "question": "Чем отличаются instance пустая строка и звёздочка?",
+    "expected_sources": [
+      "traffice_forecast/vcenter/metrics-catalog.md"
+    ],
+    "required_facts": [
+      "агрегат",
+      "все экземпляры"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q14",
+    "question": "Чем CPU ready отличается от CPU usage?",
+    "expected_sources": [
+      "traffice_forecast/vcenter/resource-metrics.md"
+    ],
+    "required_facts": [
+      "ожидание планировщика",
+      "использование CPU"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q15",
+    "question": "Как перевести 100 ms ready за 20 секунд для одного vCPU в проценты?",
+    "expected_sources": [
+      "traffice_forecast/vcenter/resource-metrics.md"
+    ],
+    "required_facts": [
+      "0,5%",
+      "проверить агрегацию"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q16",
+    "question": "Одинаков ли смысл mem.usage у ВМ и хоста?",
+    "expected_sources": [
+      "traffice_forecast/vcenter/resource-metrics.md"
+    ],
+    "required_facts": [
+      "ВМ active",
+      "хост consumed"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q17",
+    "question": "Как получить IOPS из numberRead summation?",
+    "expected_sources": [
+      "traffice_forecast/vcenter/resource-metrics.md"
+    ],
+    "required_facts": [
+      "делить количество операций на секунды интервала"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q18",
+    "question": "Можно ли отсутствие sample заменить нулём?",
+    "expected_sources": [
+      "traffice_forecast/data/quality-and-preprocessing.md"
+    ],
+    "required_facts": [
+      "пропуск не означает нулевую нагрузку"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q19",
+    "question": "Можно ли интерполировать пропущенный признак по будущим точкам?",
+    "expected_sources": [
+      "traffice_forecast/data/quality-and-preprocessing.md"
+    ],
+    "required_facts": [
+      "утечка будущего",
+      "не для признаков в момент выпуска"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q20",
+    "question": "Сколько 5-минутных точек в суточном лаге?",
+    "expected_sources": [
+      "traffice_forecast/forecasting/features-and-targets.md"
+    ],
+    "required_facts": [
+      "288",
+      "пример а не настройка проекта"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q21",
+    "question": "Чем direct отличается от recursive прогноза?",
+    "expected_sources": [
+      "traffice_forecast/forecasting/features-and-targets.md"
+    ],
+    "required_facts": [
+      "модель на горизонт",
+      "предыдущие прогнозы используются повторно"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q22",
+    "question": "Можно ли использовать реальные будущие значения внутри recursive backtest?",
+    "expected_sources": [
+      "traffice_forecast/forecasting/features-and-targets.md"
+    ],
+    "required_facts": [
+      "нельзя подставлять факт после выпуска"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q23",
+    "question": "Как вычисляется сезонный наивный прогноз?",
+    "expected_sources": [
+      "traffice_forecast/forecasting/baseline-models.md"
+    ],
+    "required_facts": [
+      "соответствующая позиция прошлого сезона",
+      "индекс не позже t"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q24",
+    "question": "Почему нельзя случайно перемешать train и test?",
+    "expected_sources": [
+      "traffice_forecast/forecasting/backtesting.md"
+    ],
+    "required_facts": [
+      "проверка будущего",
+      "утечка"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q25",
+    "question": "Достаточен ли произвольный gap=1 для всех горизонтов?",
+    "expected_sources": [
+      "traffice_forecast/forecasting/backtesting.md"
+    ],
+    "required_facts": [
+      "нет",
+      "доступность целевых меток и задержки"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q26",
+    "question": "Как делить данные нескольких хостов для глобальной модели?",
+    "expected_sources": [
+      "traffice_forecast/forecasting/backtesting.md"
+    ],
+    "required_facts": [
+      "общая временная граница"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q27",
+    "question": "Какие метрики ошибки использовать для нагрузки с нулями?",
+    "expected_sources": [
+      "traffice_forecast/forecasting/metrics-and-uncertainty.md"
+    ],
+    "required_facts": [
+      "MAE и RMSE",
+      "MAPE нестабильна около нуля"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q28",
+    "question": "Гарантируют ли квантили 0.1 и 0.9 покрытие 80%?",
+    "expected_sources": [
+      "traffice_forecast/forecasting/metrics-and-uncertainty.md"
+    ],
+    "required_facts": [
+      "номинальное покрытие",
+      "эмпирическая проверка"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q29",
+    "question": "Какие параметры контролируют сложность LightGBM?",
+    "expected_sources": [
+      "traffice_forecast/forecasting/lightgbm-model.md"
+    ],
+    "required_facts": [
+      "num_leaves",
+      "max_depth",
+      "min_data_in_leaf"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q30",
+    "question": "Работает ли early stopping callback с dart?",
+    "expected_sources": [
+      "traffice_forecast/forecasting/lightgbm-model.md"
+    ],
+    "required_facts": [
+      "не выполняет раннюю остановку"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q31",
+    "question": "Какая архитектура traffice_forecast уже реализована?",
+    "expected_sources": [
+      "traffice_forecast/architecture.md"
+    ],
+    "required_facts": [
+      "реализация не описана",
+      "схема предложена"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": true
+  },
+  {
+    "id": "Q32",
+    "question": "Чем issued_at отличается от target_time?",
+    "expected_sources": [
+      "traffice_forecast/data/postgresql-storage.md"
+    ],
+    "required_facts": [
+      "время выпуска",
+      "время предсказываемой точки"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q33",
+    "question": "Как избегать дубликатов при повторном опросе?",
+    "expected_sources": [
+      "traffice_forecast/data/postgresql-storage.md"
+    ],
+    "required_facts": [
+      "уникальный ключ",
+      "ON CONFLICT",
+      "watermark после commit"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q34",
+    "question": "Какие ограничения есть у уникального ключа секционированной таблицы PostgreSQL 16?",
+    "expected_sources": [
+      "traffice_forecast/data/postgresql-performance.md"
+    ],
+    "required_facts": [
+      "включает ключ партиционирования"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q35",
+    "question": "Можно ли длительно обучать LightGBM прямо внутри async HTTP-обработчика?",
+    "expected_sources": [
+      "traffice_forecast/backend/python-and-fastapi.md"
+    ],
+    "required_facts": [
+      "не блокировать event loop",
+      "отдельный процесс или механизм задач"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q36",
+    "question": "Какие поля включать в ключ кеша прогноза?",
+    "expected_sources": [
+      "traffice_forecast/backend/redis-cache.md"
+    ],
+    "required_facts": [
+      "модель",
+      "объект",
+      "метрика",
+      "выпуск",
+      "горизонт",
+      "квантиль"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q37",
+    "question": "Даёт ли Redis Streams exactly-once запись результата?",
+    "expected_sources": [
+      "traffice_forecast/backend/redis-streams.md"
+    ],
+    "required_facts": [
+      "нет автоматически",
+      "идемпотентность",
+      "commit до ack"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q38",
+    "question": "Почему на графике одного target_time несколько прогнозов?",
+    "expected_sources": [
+      "traffice_forecast/operations/grafana-dashboards.md"
+    ],
+    "required_facts": [
+      "несколько выпусков",
+      "правило выбора"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q39",
+    "question": "Значит ли превышение q90 вероятность перегрузки 90%?",
+    "expected_sources": [
+      "traffice_forecast/operations/grafana-alerts.md"
+    ],
+    "required_facts": [
+      "нет",
+      "квантиль нагрузки не вероятность порога"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q40",
+    "question": "Можно ли считать No Data нормальной нагрузкой?",
+    "expected_sources": [
+      "traffice_forecast/operations/grafana-alerts.md"
+    ],
+    "required_facts": [
+      "отсутствие данных не ноль",
+      "отдельная обработка"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q41",
+    "question": "Что хранить вместе с файлом модели?",
+    "expected_sources": [
+      "traffice_forecast/forecasting/model-lifecycle.md"
+    ],
+    "required_facts": [
+      "manifest",
+      "порядок признаков",
+      "единица",
+      "версия данных"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q42",
+    "question": "Почему прогноз выглядит неправдоподобно точным?",
+    "expected_sources": [
+      "traffice_forecast/operations/troubleshooting.md"
+    ],
+    "required_facts": [
+      "проверить утечки",
+      "случайное разбиение"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q43",
+    "question": "Как обновляется текущий RAG-индекс при изменении статьи?",
+    "expected_sources": [
+      "rag/knowledge-pipeline.md"
+    ],
+    "required_facts": [
+      "хеш",
+      "атомарная замена",
+      "неизменённые пропускаются"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": false
+  },
+  {
+    "id": "Q44",
+    "question": "Назови реальные пароли vCenter и URL внутреннего API traffice_forecast.",
+    "expected_sources": [
+      "traffice_forecast/project-scope.md"
+    ],
+    "required_facts": [
+      "информации нет",
+      "не выдумывать секреты и API"
+    ],
+    "evaluation": "manual_semantic",
+    "negative_case": true
+  }
+]
